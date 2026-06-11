@@ -14,7 +14,7 @@ const projects = [
   },
   {
     id: 2,
-    title: 'Task Management App',
+    title: 'chat-app',
     description: 'A drag-and-drop Kanban board for managing projects and tasks with real-time collaboration via WebSockets.',
     tags: ['React', 'TypeScript', 'Socket.io', 'PostgreSQL'],
     category: 'Full Stack',
